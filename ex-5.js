@@ -2,3 +2,7 @@
 let companyName = "TechUp";
 
 // Start coding here
+for (let companyLetter = 0; companyLetter<companyName.length; companyLetter++){
+    
+    console.log(`Number: ${companyLetter} character is ${companyName[companyLetter]}`);
+}
